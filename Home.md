@@ -5,4 +5,4 @@ I will try to keep everything simple, straightforward and no self-promotion. I r
 
 Introduction
 1. [Serial communication](https://github.com/vitsensei/Danthon/wiki/Serial-communication)
-    1. Creating a simple interface between Python and Arduino
+    1. [Creating a simple interface between Python and Arduino](https://github.com/vitsensei/Danthon/wiki/Creating-a-simple-interface-between-Python-and-Arduino)
